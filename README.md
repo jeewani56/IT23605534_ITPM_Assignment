@@ -16,11 +16,9 @@ https://www.pixelssuite.com/chat-translator
 
 Open Command Prompt inside the project folder and run:
 
-pip install -U pip
-
-pip install playwright openpyxl
-
-playwright install
+-pip install -U pip
+-pip install playwright openpyxl
+-playwright install
 
 ##  How to Run the Project
 
@@ -47,20 +45,20 @@ python IT23605534_test_automation.py --excel "D:\IT23605534\IT23605534_Test case
 ---
 
 ## Covered Scenarios
-Question forms
-Command forms
-Greetings
-Requests & Responses
-Repeated words
-Punctuation usage
-Romanization / spelling variations
-English word insertions
-Multi-word English phrases
-Digital terms & app names
-Abbreviations & acronyms
-Numbers, currency, dates & time formats
-Slang and casual phrases
-Emojis and online identifiers
+-Question forms
+-Command forms
+-Greetings
+-Requests & Responses
+-Repeated words
+-Punctuation usage
+-Romanization / spelling variations
+-English word insertions
+-Multi-word English phrases
+-Digital terms & app names
+-Abbreviations & acronyms
+-Numbers, currency, dates & time formats
+-Slang and casual phrases
+-Emojis and online identifiers
 
 
 
