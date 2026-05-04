@@ -17,7 +17,9 @@ https://www.pixelssuite.com/chat-translator
 Open Command Prompt inside the project folder and run:
 
 pip install -U pip
+
 pip install playwright openpyxl
+
 playwright install
 
 ##  How to Run the Project
